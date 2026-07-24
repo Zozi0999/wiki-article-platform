@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ensiklo — Platform Artikel Terbuka</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-left">
+    <button id="hamburger-btn" class="icon-btn" aria-label="Buka/tutup menu" title="Menu">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </button>
+    <a href="#/" class="site-logo">
+      <span class="logo-mark">E</span>
+      <span class="logo-text">Ensiklo<small>platform artikel terbuka</small></span>
+    </a>
+  </div>
+
+  <div class="header-right">
+    <div class="search-wrap">
+      <input id="search-input" type="text" placeholder="Cari artikel…" autocomplete="off">
+      <button id="search-btn" class="icon-btn" aria-label="Cari" title="Cari">
+        <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 5L20.49 19l-5-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/></svg>
+      </button>
+      <div id="search-suggest" class="search-suggest hidden"></div>
+    </div>
+    <button id="theme-toggle" class="icon-btn" aria-label="Ganti tema" title="Ganti tema terang/gelap">
+      <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 4a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0V5a1 1 0 0 1 1-1zm0 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 12a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0v-1a1 1 0 0 1 1-1zm8-8a1 1 0 0 1 1 1v0a1 1 0 1 1-2 0 1 1 0 0 1 1-1zM4 12a1 1 0 0 1-1 1H3a1 1 0 0 1 0-2h0a1 1 0 0 1 1 1zm14.24 6.24a1 1 0 0 1 1.42 0l.7.71a1 1 0 1 1-1.41 1.41l-.71-.7a1 1 0 0 1 0-1.42zM5.64 5.64a1 1 0 0 1 1.42 0l.7.7A1 1 0 1 1 6.35 7.76l-.71-.7a1 1 0 0 1 0-1.42zm12.02-.71a1 1 0 0 1 0 1.42l-.7.7a1 1 0 1 1-1.42-1.41l.71-.71a1 1 0 0 1 1.41 0zM6.35 16.94a1 1 0 0 1 0 1.42l-.71.7a1 1 0 1 1-1.41-1.41l.7-.71a1 1 0 0 1 1.42 0z"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="layout">
+  <nav id="sidebar" class="sidebar">
+    <div class="side-section">
+      <h3>Navigasi</h3>
+      <ul>
+        <li><a href="#/">🏠 Beranda</a></li>
+        <li><a href="#/articles">📚 Daftar Isi</a></li>
+        <li><a href="#/random">🎲 Artikel Acak</a></li>
+        <li><a href="#/about">ℹ️ Tentang</a></li>
+      </ul>
+    </div>
+    <div class="side-section">
+      <h3>Kontribusi</h3>
+      <ul>
+        <li><a href="#/help">❓ Bantuan</a></li>
+        <li><a href="#/upload">⬆️ Unggah Artikel</a></li>
+        <li><a href="#/recent-changes">🕘 Perubahan Terbaru</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div id="sidebar-overlay" class="sidebar-overlay hidden"></div>
+
+  <main id="app" class="main-content"></main>
+</div>
+
+<footer class="site-footer">
+  <p>Ensiklo — proyek demo platform artikel. Konten bersifat placeholder/fiktif, disimpan secara lokal di peramban Anda (localStorage).</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
