@@ -58,3 +58,4 @@ Saat pertama kali dibuka, situs otomatis mengisi 5 artikel contoh (fiktif, linta
 - Data tersimpan per-peramban/perangkat (tidak sinkron antar perangkat).
 - Gambar disimpan sebagai base64 di `localStorage`, yang punya batas kapasitas (~5-10MB tergantung peramban) — cocok untuk demo, kurang cocok untuk produksi dengan banyak gambar besar.
 - Tidak ada autentikasi pengguna; siapa pun yang membuka situs bisa mengunggah/menghapus artikel (sesuai untuk demo lokal, perlu ditambah backend + auth untuk multi-pengguna nyata).
+# wiki-article-platform
